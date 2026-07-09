@@ -282,7 +282,7 @@
     "remark-breaks": "^4.0.0",
     "remark-gfm": "^4.0.1",
     "resend": "^6.1.2",
-    "sanity": "^4.10.1",
+    "sanity": "^6.4.0",
     "sass": "^1.97.3",
     "sharp": "^0.34.5",
     "shiki": "^3.23.0",
