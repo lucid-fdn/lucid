@@ -239,7 +239,7 @@
     "@upstash/redis": "^1.35.4",
     "ai": "6.0.74",
     "antd": "^5.29.3",
-    "axios": "^1.12.2",
+    "axios": "^1.18.1",
     "bs58": "^6.0.0",
     "canvas-confetti": "^1.9.3",
     "class-variance-authority": "^0.7.1",
